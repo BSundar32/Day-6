@@ -4,7 +4,7 @@
 
 // 1.
 
-//using anonymous function
+//map using anonymous function
 
 let fruits = ["mangoe", "orange", "apple"];
 let modifiedFruits = fruits.map(function (item) {
@@ -23,6 +23,13 @@ console.log(newFruits);
 let arr = ["mangoe", "orange", "apple"];
 let result = arr.map((item) => item + "s");
 console.log(result);
+
+//map using arrow function with block body
+let array = ["mangoe", "orange", "apple"];
+let res = array.map((item) => {
+  return item + "s";
+});
+console.log(res);
 
 // 2.
 
@@ -44,6 +51,13 @@ console.log(filteredArray);
 let numbers = [10, 11, 12, 89, 35, 156, 199, 25, 32, 87];
 let filtered = numbers.filter((num) => num > 80);
 console.log(filtered);
+
+//filter using arrow function with block body
+let numberList = [10, 11, 12, 89, 35, 156, 199, 25, 32, 87];
+let filteredList = numberList.filter((num) => {
+  return num > 80;
+});
+console.log(filteredList);
 
 // 3. using reduce
 
